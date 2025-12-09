@@ -1,0 +1,30 @@
+{
+  "system_id": "SYSTEM_REAL_NORMAL_001",
+  "description": "Real LNP near Normal-like membrane (placeholder geometry; replace PDB later with true LNP+Normal membrane system).",
+  "group": "real_membrane_interaction",
+  "membrane_type": "Normal",
+
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "",
+  "drug": "Paclitaxel",
+  "drug_loading_wt_fraction": 0.08,
+  "notes": "Normal-like real MD system. For now may reuse waterbox PDB; later replace with real LNP+Normal membrane coordinates.",
+
+  "forcefield": {
+    "lipids": [],
+    "water": "tip3p.xml",
+    "drug": ""
+  },
+  "simulation": {
+    "temperature_K": 310,
+    "friction_per_ps": 1.0,
+    "timestep_fs": 2.0,
+    "cutoff_nm": 1.2,
+    "constraints": "HBonds",
+    "pressure_bar": 1.0
+  }
+}

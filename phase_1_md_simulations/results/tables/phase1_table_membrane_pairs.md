@@ -1,0 +1,6 @@
+| pair_name           | design_tag                | tnbc_system_id   | normal_system_id   |   tnbc_rmsd_mean_A |   normal_rmsd_mean_A |   delta_rmsd_mean_A |   tnbc_rg_mean_nm |   normal_rg_mean_nm |   delta_rg_mean_nm |
+|:--------------------|:--------------------------|:-----------------|:-------------------|-------------------:|---------------------:|--------------------:|------------------:|--------------------:|-------------------:|
+| DOPC_based          | DOPC LNP + PTX            | SYSTEM_017       | SYSTEM_018         |            59.1338 |              58.1723 |            0.96154  |           8.04111 |             7.75909 |           0.282024 |
+| DOPE_helper         | DOPE helper + PTX         | SYSTEM_015       | SYSTEM_016         |            57.571  |              57.976  |           -0.405056 |           7.76572 |             7.66485 |           0.100873 |
+| DOTAP_TNBC_targeted | DOTAP TNBC-targeted + PTX | SYSTEM_013       | SYSTEM_014         |            59.3309 |              58.3202 |            1.01068  |           7.95577 |             7.74603 |           0.209739 |
+| baseline_DSPC_MC3   | Baseline DSPC/MC3 + PTX   | SYSTEM_011       | SYSTEM_012         |            58.5106 |              58.6373 |           -0.12674  |           7.74111 |             8.122   |          -0.380889 |

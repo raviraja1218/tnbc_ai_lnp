@@ -1,0 +1,4 @@
+name,short_name,class,mechanism,tnbc_relevance,notes
+Paclitaxel,PTX,Chemotherapy,Microtubule stabilizer,Standard chemotherapy for TNBC,"Hydrophobic, often loaded in LNPs or micelles"
+Doxorubicin,DOX,Anthracycline,"Topoisomerase II inhibitor, DNA intercalation",Commonly used in TNBC regimens,"Fluorescent, useful for imaging uptake"
+Olaparib,OLA,Targeted therapy,PARP inhibitor,Effective in BRCA-mutated TNBC,Model targeted small molecule for TNBC

@@ -1,0 +1,26 @@
+tolerance 2.0
+filetype pdb
+output lnp_core_raw.pdb
+
+# Approximate LNP radius ~6 nm
+# Center at origin
+
+structure ../lipid_library/coordinates/DSPC.pdb
+  number 120
+  inside sphere 0.0 0.0 0.0 6.0
+end structure
+
+structure ../lipid_library/coordinates/MC3.pdb
+  number 30
+  inside sphere 0.0 0.0 0.0 5.5
+end structure
+
+structure ../lipid_library/coordinates/Cholesterol.pdb
+  number 60
+  inside sphere 0.0 0.0 0.0 6.0
+end structure
+
+structure ../lipid_library/coordinates/DSPE-PEG2000.pdb
+  number 20
+  inside sphere 0.0 0.0 0.0 6.5
+end structure

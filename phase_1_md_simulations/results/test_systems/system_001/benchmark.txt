@@ -1,0 +1,3 @@
+Simulated time (ns): 0.0100
+Wall time (s): 17.43
+Performance (ns/day): 49.57

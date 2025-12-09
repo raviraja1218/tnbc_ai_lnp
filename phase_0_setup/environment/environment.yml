@@ -1,0 +1,15 @@
+name: tnbc_ai_lnp
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - jupyter
+  - openmm
+  - mdtraj
+  - mdanalysis
+  - rdkit
+  - pip

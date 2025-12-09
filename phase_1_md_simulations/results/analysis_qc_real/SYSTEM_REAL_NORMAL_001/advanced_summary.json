@@ -1,0 +1,38 @@
+{
+  "system_id": "SYSTEM_REAL_NORMAL_001",
+  "n_frames": 50,
+  "dt_ns_assumed": 0.001,
+  "total_time_ns": 0.05,
+  "lnp_selection": "all",
+  "drug_selection": "resname PTX or resname DOX or resname OLA",
+  "membrane_selection": "resname POPC or resname POPG or resname DPPC or resname DSPC or resname CHOL",
+  "lnp_rg_nm": {
+    "mean": 30.111903525499237,
+    "std": 0.0493765155694095,
+    "min": 29.956183906103323,
+    "max": 30.227695255421413
+  },
+  "drug_encapsulation": {
+    "lnp_selection": "all",
+    "drug_selection": "resname PTX or resname DOX or resname OLA",
+    "n_lnp_atoms": 21384,
+    "n_drug_atoms": 0,
+    "n_drug_residues": 0,
+    "cutoff_nm": 3.0,
+    "frames_analyzed": 0,
+    "mean_fraction_encapsulated": null,
+    "std_fraction_encapsulated": null,
+    "per_frame_fraction_encapsulated": []
+  },
+  "lnp_membrane_distance": {
+    "lnp_selection": "all",
+    "membrane_selection": "resname POPC or resname POPG or resname DPPC or resname DSPC or resname CHOL",
+    "n_lnp_atoms": 21384,
+    "n_membrane_atoms": 0,
+    "frames_analyzed": 0,
+    "distance_nm": null,
+    "distance_nm_series": []
+  },
+  "topology_path": "/home/raviraja/projects/tnbc_ai_lnp/phase_1_md_simulations/data/real_systems/SYSTEM_REAL_NORMAL_001/initial_structure.pdb",
+  "trajectory_path": "/home/raviraja/projects/tnbc_ai_lnp/phase_1_md_simulations/results/real_runs/SYSTEM_REAL_NORMAL_001/trajectory.dcd"
+}

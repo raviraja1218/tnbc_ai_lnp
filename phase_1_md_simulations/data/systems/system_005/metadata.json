@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_005",
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "DC-Chol",
+  "ph_helper": "",
+  "drug": "Doxorubicin",
+  "drug_loading_wt_fraction": 0.09,
+  "notes": "TNBC-targeted: add DC-Chol",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

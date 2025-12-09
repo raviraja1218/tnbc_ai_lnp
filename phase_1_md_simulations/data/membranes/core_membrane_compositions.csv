@@ -1,0 +1,3 @@
+membrane_id,type,description,POPC_mol_percent,POPG_mol_percent,CHOL_mol_percent,SM_mol_percent,notes
+TNBC_CORE_01,TNBC,TNBC-like membrane with higher negative charge and cholesterol,45,15,30,10,Simplified TNBC membrane: more anionic lipids + high cholesterol
+NORMAL_CORE_01,Normal,Normal mammary epithelial membrane,70,5,20,5,Simplified normal membrane: less anionic character

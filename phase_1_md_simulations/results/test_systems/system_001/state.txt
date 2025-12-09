@@ -1,0 +1,1 @@
+<openmm.openmm.State; proxy of <Swig Object of type 'OpenMM::State *' at 0x74834e951af0> >

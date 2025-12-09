@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environments
+.env/
+.venv/
+env/
+conda_env/
+*.sqlite
+
+# MD trajectories (HUGE files, NEVER upload)
+*.dcd
+*.xtc
+*.trr
+*.nc
+*.h5
+*.hdf5
+
+phase_1_md_simulations/results/core_runs/
+phase_1_md_simulations/results/real_runs/
+phase_1_md_simulations/results/free_energy/
+phase_1_md_simulations/results/endosomal_escape/
+
+# Logs
+*.log
+*.out
+*.err
+
+# Large figures
+*.tiff
+*.psd
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

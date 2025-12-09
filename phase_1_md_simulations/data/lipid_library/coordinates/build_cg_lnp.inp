@@ -1,0 +1,27 @@
+tolerance 2.0
+filetype pdb
+output cg_lnp.pdb
+
+# DSPC beads (50%)
+structure CG_DSPC.pdb
+  number 50
+  inside sphere 0. 0. 0. 4.0
+end structure
+
+# MC3 beads (35%)
+structure CG_MC3.pdb
+  number 35
+  inside sphere 0. 0. 0. 4.0
+end structure
+
+# Cholesterol beads (10%)
+structure CG_CHOL.pdb
+  number 10
+  inside sphere 0. 0. 0. 4.0
+end structure
+
+# Paclitaxel beads (5%)
+structure CG_PAC.pdb
+  number 5
+  inside sphere 0. 0. 0. 3.0
+end structure

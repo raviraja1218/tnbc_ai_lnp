@@ -1,0 +1,9 @@
+[ defaults ]
+; nbfunc        comb-rule       gen-pairs       fudgeLJ fudgeQQ
+1               2               yes             0.5     0.8333
+
+[ atomtypes ]
+; name   at.num    mass    charge   ptype   sigma      epsilon
+D       72        72.000  0.000     A       0.470000   3.50000
+P       72        72.000  0.000     A       0.470000   3.50000
+C       72        72.000  0.000     A       0.470000   3.50000

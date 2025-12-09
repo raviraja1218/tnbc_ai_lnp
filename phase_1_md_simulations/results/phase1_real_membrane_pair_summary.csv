@@ -1,0 +1,2 @@
+pair_name,tnbc_system_id,normal_system_id,tnbc_rmsd_mean_nm,normal_rmsd_mean_nm,delta_rmsd_mean_nm,tnbc_rg_mean_nm,normal_rg_mean_nm,delta_rg_mean_nm,tnbc_time_ns,normal_time_ns,tnbc_frames,normal_frames
+real_membrane_pair,SYSTEM_REAL_TNBC_001,SYSTEM_REAL_NORMAL_001,3.739034414291382,3.717344284057617,0.02169013023376465,3.013055630539361,3.01318475519669,-0.00012912465732872747,0.25,0.25,250,250

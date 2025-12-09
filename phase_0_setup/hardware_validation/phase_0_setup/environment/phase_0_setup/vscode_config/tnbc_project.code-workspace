@@ -1,0 +1,25 @@
+{
+  "folders": [
+    { "path": ".." },
+    { "path": "../phase_0_setup" },
+    { "path": "../phase_1_md_simulations" },
+    { "path": "../phase_2_ml_models" },
+    { "path": "../phase_3_generative_design" },
+    { "path": "../phase_4_validation" },
+    { "path": "../phase_5_manuscript" },
+    { "path": "../visualizations" },
+    { "path": "../data" },
+    { "path": "../docs" }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "~/miniconda3/envs/tnbc_ai_lnp/bin/python",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "editor.formatOnSave": true,
+    "editor.rulers": [80, 100],
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "jupyter.notebookFileRoot": "${workspaceFolder}"
+  }
+}

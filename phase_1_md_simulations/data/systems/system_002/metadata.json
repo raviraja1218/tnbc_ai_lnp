@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_002",
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "",
+  "drug": "Doxorubicin",
+  "drug_loading_wt_fraction": 0.1,
+  "notes": "Baseline LNP: DSPC/MC3/CHOL/PEG + DOX",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_008",
+  "structural_lipid": "DOPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "",
+  "drug": "Paclitaxel",
+  "drug_loading_wt_fraction": 0.08,
+  "notes": "DOPC-based LNP",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

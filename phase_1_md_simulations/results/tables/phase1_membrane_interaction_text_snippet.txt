@@ -1,0 +1,8 @@
+Membrane interaction summary (auto-generated):
+
+We compared four LNP designs across TNBC vs normal membranes. For each pair, ΔRᵍ = Rᵍ(TNBC) – Rᵍ(normal) and ΔRMSD = RMSD(TNBC) – RMSD(normal):
+
+- DOPC LNP + PTX: ΔRᵍ = 0.282 nm, ΔRMSD = 0.962 Å
+- DOPE helper + PTX: ΔRᵍ = 0.101 nm, ΔRMSD = -0.405 Å
+- DOTAP TNBC-targeted + PTX: ΔRᵍ = 0.210 nm, ΔRMSD = 1.011 Å
+- Baseline DSPC/MC3 + PTX: ΔRᵍ = -0.381 nm, ΔRMSD = -0.127 Å

@@ -1,0 +1,21 @@
+name,short_name,category,notes
+DSPC,DSPC,structural,"Distearoylphosphatidylcholine, common structural lipid"
+DPPC,DPPC,structural,"Dipalmitoylphosphatidylcholine, structural lipid"
+DOPC,DOPC,structural,"Dioleoylphosphatidylcholine, unsaturated structural lipid"
+POPC,POPC,structural,"Palmitoyl-oleoyl-phosphatidylcholine, common bilayer lipid"
+Cholesterol,CHOL,cholesterol,"Stabilizes lipid bilayers, controls fluidity"
+DSPE-PEG2000,DSPE-PEG2000,stealth,PEGylated lipid for long circulation
+DMPE-PEG2000,DMPE-PEG2000,stealth,Alternative PEG-lipid for stealth
+DLin-MC3-DMA,MC3,ionizable,Clinically used ionizable lipid (Onpattro LNPs)
+SM-102,SM-102,ionizable,Ionizable lipid used in mRNA vaccines
+ALC-0315,ALC-0315,ionizable,Ionizable lipid used in COVID-19 LNPs
+DOTAP,DOTAP,cationic,"Cationic lipid, enhances cell interaction"
+DOTMA,DOTMA,cationic,"Cationic lipid, transfection agent"
+DC-Chol,DC-CHOL,cationic,Cationic cholesterol derivative
+DOPE,DOPE,pH_sensitive,"Forms inverted hexagonal phases, helps fusion"
+CHEMS,CHEMS,pH_sensitive,"Cholesteryl hemisuccinate, pH-sensitive behavior"
+POPG,POPG,structural,Negatively charged phosphatidylglycerol
+PS_generic,PS,structural,Generic phosphatidylserine-like lipid (TNBC exposure)
+Sphingomyelin_generic,SM,structural,Generic sphingomyelin-like lipid
+HelperLipid_1,HL1,helper,Placeholder helper lipid for diversity
+HelperLipid_2,HL2,helper,Placeholder helper lipid for diversity

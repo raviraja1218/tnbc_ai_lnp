@@ -1,0 +1,165 @@
+Remark line goes here
+MASS
+c6 12.010        0.878               same as c3 
+
+BOND
+c6-oh  316.70   1.423       same as c3-oh, penalty score=  0.0
+c6-os  308.60   1.432       same as c3-os, penalty score=  0.0
+c6-c6  300.90   1.538       same as c3-c3, penalty score=  0.0
+c3-c6  300.90   1.538       same as c3-c3, penalty score=  0.0
+c2-c6  326.80   1.510       same as c2-c3, penalty score=  0.0
+c6-hc  330.60   1.097       same as c3-hc, penalty score=  0.0
+c -c6  313.00   1.524       same as  c-c3, penalty score=  0.0
+c6-h1  330.60   1.097       same as c3-h1, penalty score=  0.0
+
+ANGLE
+c6-c3-os   68.000     107.970   same as c3-c3-os, penalty score=  0.0
+c3-c6-oh   67.500     110.190   same as c3-c3-oh, penalty score=  0.0
+c6-c6-oh   67.500     110.190   same as c3-c3-oh, penalty score=  0.0
+c6-c3-oh   67.500     110.190   same as c3-c3-oh, penalty score=  0.0
+c2-c6-os   68.500     108.560   same as c2-c3-os, penalty score=  0.0
+c6-c6-os   68.000     107.970   same as c3-c3-os, penalty score=  0.0
+h1-c6-os   50.800     109.780   same as h1-c3-os, penalty score=  0.0
+c6-c -o    67.400     123.200   same as c3-c -o , penalty score=  0.0
+c3-c6-c6   62.900     111.510   same as c3-c3-c3, penalty score=  0.0
+c2-c6-c6   63.400     111.560   same as c2-c3-c3, penalty score=  0.0
+c6-c6-hc   46.300     109.800   same as c3-c3-hc, penalty score=  0.0
+c3-c3-c6   62.900     111.510   same as c3-c3-c3, penalty score=  0.0
+c6-c3-h1   46.400     109.560   same as c3-c3-h1, penalty score=  0.0
+c6-c6-c6   62.900     111.510   same as c3-c3-c3, penalty score=  0.0
+c6-c3-hc   46.300     109.800   same as c3-c3-hc, penalty score=  0.0
+c6-c3-c6   62.900     111.510   same as c3-c3-c3, penalty score=  0.0
+c6-c2-c6   62.900     115.650   same as c3-c2-c3, penalty score=  0.0
+c2-c2-c6   64.100     123.630   same as c2-c2-c3, penalty score=  0.0
+c6-oh-ho   47.400     107.260   same as c3-oh-ho, penalty score=  0.0
+c -c6-c6   63.300     111.040   same as c -c3-c3, penalty score=  0.0
+c2-c6-c3   63.400     111.560   same as c2-c3-c3, penalty score=  0.0
+c3-c6-hc   46.300     109.800   same as c3-c3-hc, penalty score=  0.0
+c3-c2-c6   62.900     115.650   same as c3-c2-c3, penalty score=  0.0
+c6-c2-ce   64.000     123.150   same as c3-c2-ce, penalty score=  0.0
+c3-c6-c3   62.900     111.510   same as c3-c3-c3, penalty score=  0.0
+c2-c6-hc   47.000     110.360   same as c2-c3-hc, penalty score=  0.0
+c2-c6-h1   47.100     109.960   same as c2-c3-h1, penalty score=  0.0
+c6-c -ce   62.900     116.440   same as c3-c -ce, penalty score=  0.0
+c6-c6-h1   46.400     109.560   same as c3-c3-h1, penalty score=  0.0
+c -os-c6   63.300     115.980   same as c -os-c3, penalty score=  0.0
+c -c6-hc   46.900     108.770   same as c -c3-hc, penalty score=  0.0
+hc-c6-hc   39.400     107.580   same as hc-c3-hc, penalty score=  0.0
+
+DIHE
+os-c3-c6-oh   1    0.144         0.000          -3.000      same as os-c3-c3-oh
+os-c3-c6-oh   1    1.175         0.000           2.000      same as os-c3-c3-oh, penalty score=  0.0
+c6-c3-c6-oh   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+h1-c3-c6-oh   1    0.000         0.000          -3.000      same as h1-c3-c3-oh
+h1-c3-c6-oh   1    0.250         0.000           1.000      same as h1-c3-c3-oh, penalty score=  0.0
+c2-c6-c6-oh   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c6-c6-oh   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c -c6-c6-oh   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+hc-c6-c6-oh   1    0.000         0.000          -3.000      same as hc-c3-c3-oh
+hc-c6-c6-oh   1    0.250         0.000           1.000      same as hc-c3-c3-oh, penalty score=  0.0
+os-c3-c6-c6   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c6-c3-c6-c6   1    0.180         0.000          -3.000      same as c3-c3-c3-c3
+c6-c3-c6-c6   1    0.250       180.000          -2.000      same as c3-c3-c3-c3
+c6-c3-c6-c6   1    0.200       180.000           1.000      same as c3-c3-c3-c3, penalty score=  0.0
+h1-c3-c6-c6   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c6-c2-c6-c6   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c2-c2-c6-c6   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c6-c6-c6-c6   1    0.180         0.000          -3.000      same as c3-c3-c3-c3
+c6-c6-c6-c6   1    0.250       180.000          -2.000      same as c3-c3-c3-c3
+c6-c6-c6-c6   1    0.200       180.000           1.000      same as c3-c3-c3-c3, penalty score=  0.0
+c6-c6-c6-hc   1    0.160         0.000           3.000      same as hc-c3-c3-c3, penalty score=  0.0
+oh-c3-c6-c6   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c3-c6-c6   1    0.180         0.000          -3.000      same as c3-c3-c3-c3
+c3-c3-c6-c6   1    0.250       180.000          -2.000      same as c3-c3-c3-c3
+c3-c3-c6-c6   1    0.200       180.000           1.000      same as c3-c3-c3-c3, penalty score=  0.0
+hc-c3-c6-c6   1    0.160         0.000           3.000      same as hc-c3-c3-c3, penalty score=  0.0
+c6-c2-c6-os   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c6-c2-c6-h1   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c3-c2-c6-c6   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+ce-c2-c6-c6   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+o -c -c6-c6   6    0.000       180.000           2.000      same as X -c -c3-X , penalty score=  0.0
+ce-c -c6-c6   6    0.000       180.000           2.000      same as X -c -c3-X , penalty score=  0.0
+c6-c2-c6-c3   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c2-c2-c6-c3   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c2-c6-c6-c3   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c6-c6-c3   1    0.180         0.000          -3.000      same as c3-c3-c3-c3
+c3-c6-c6-c3   1    0.250       180.000          -2.000      same as c3-c3-c3-c3
+c3-c6-c6-c3   1    0.200       180.000           1.000      same as c3-c3-c3-c3, penalty score=  0.0
+c -c6-c6-c3   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c6-c6-hc   1    0.160         0.000           3.000      same as hc-c3-c3-c3, penalty score=  0.0
+c -c6-c6-c6   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c6-c6-c6   1    0.180         0.000          -3.000      same as c3-c3-c3-c3
+c3-c6-c6-c6   1    0.250       180.000          -2.000      same as c3-c3-c3-c3
+c3-c6-c6-c6   1    0.200       180.000           1.000      same as c3-c3-c3-c3, penalty score=  0.0
+hc-c3-c6-c3   1    0.160         0.000           3.000      same as hc-c3-c3-c3, penalty score=  0.0
+c2-c6-c6-c6   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c6-c6-c6-os   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c6-c6-c6-h1   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+hc-c3-c6-c2   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+hc-c3-ce-c2   1    0.380       180.000          -3.000      same as hc-c3-c2-c2
+hc-c3-ce-c2   1    0.000         0.000          -2.000      same as hc-c3-c2-c2
+hc-c3-ce-c2   1    1.150         0.000           1.000      same as hc-c3-c2-c2, penalty score=237.0
+os-c3-c6-c2   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c6-c3-c6-c2   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+h1-c3-c6-c2   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+o -c -os-c6   1    2.700       180.000          -2.000      same as o -c -os-c3
+o -c -os-c6   1    1.400       180.000           1.000      same as o -c -os-c3, penalty score=  0.0
+c3-c -os-c6   1    2.700       180.000          -2.000      same as c3-c -os-c3
+c3-c -os-c6   1    0.000         0.000          -1.000      same as c3-c -os-c3
+c3-c -os-c6   1    1.150         0.000           3.000      same as c3-c -os-c3, penalty score=  0.0
+oh-c3-c6-c3   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c3-c6-c3   1    0.180         0.000          -3.000      same as c3-c3-c3-c3
+c3-c3-c6-c3   1    0.250       180.000          -2.000      same as c3-c3-c3-c3
+c3-c3-c6-c3   1    0.200       180.000           1.000      same as c3-c3-c3-c3, penalty score=  0.0
+h1-c3-c6-c3   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c2-c6-c3   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+ce-c2-c6-c3   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+hc-c3-ce-c    1    0.380       180.000          -3.000      same as hc-c3-c2-c2
+hc-c3-ce-c    1    0.000         0.000          -2.000      same as hc-c3-c2-c2
+hc-c3-ce-c    1    1.150         0.000           1.000      same as hc-c3-c2-c2, penalty score=324.0
+c2-c2-c6-os   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c2-c2-c6-h1   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c6-c3-os-c    1    0.383         0.000          -3.000      same as c3-c3-os-c 
+c6-c3-os-c    1    0.800       180.000           1.000      same as c3-c3-os-c , penalty score=  0.0
+c2-c6-os-c    3    1.150         0.000           3.000      same as X -c3-os-X , penalty score=  0.0
+c6-c6-os-c    1    0.383         0.000          -3.000      same as c3-c3-os-c 
+c6-c6-os-c    1    0.800       180.000           1.000      same as c3-c3-os-c , penalty score=  0.0
+h1-c6-os-c    3    1.150         0.000           3.000      same as X -c3-os-X , penalty score=  0.0
+os-c3-c6-hc   1    0.000         0.000          -3.000      same as hc-c3-c3-os
+os-c3-c6-hc   1    0.250         0.000           1.000      same as hc-c3-c3-os, penalty score=  0.0
+c6-c3-c6-hc   1    0.160         0.000           3.000      same as hc-c3-c3-c3, penalty score=  0.0
+h1-c3-c6-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c6-c2-c6-hc   6    0.000         0.000           2.000      same as X -c2-c3-X , penalty score=  0.0
+c2-c2-c6-hc   1    0.380       180.000          -3.000      same as hc-c3-c2-c2
+c2-c2-c6-hc   1    0.000         0.000          -2.000      same as hc-c3-c2-c2
+c2-c2-c6-hc   1    1.150         0.000           1.000      same as hc-c3-c2-c2, penalty score=  0.0
+hc-c6-c6-hc   1    0.150         0.000           3.000      same as hc-c3-c3-hc, penalty score=  0.0
+o -c -c6-hc   1    0.800         0.000          -1.000      same as hc-c3-c -o 
+o -c -c6-hc   1    0.000         0.000          -2.000      same as hc-c3-c -o 
+o -c -c6-hc   1    0.080       180.000           3.000      same as hc-c3-c -o , penalty score=  0.0
+ce-c -c6-hc   6    0.000       180.000           2.000      same as X -c -c3-X , penalty score=  0.0
+hc-c6-c6-os   1    0.000         0.000          -3.000      same as hc-c3-c3-os
+hc-c6-c6-os   1    0.250         0.000           1.000      same as hc-c3-c3-os, penalty score=  0.0
+c2-c6-c6-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+h1-c6-c6-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c6-oh-ho   1    0.160         0.000          -3.000      same as ho-oh-c3-c3
+c3-c6-oh-ho   1    0.250         0.000           1.000      same as ho-oh-c3-c3, penalty score=  0.0
+c6-c6-oh-ho   1    0.160         0.000          -3.000      same as ho-oh-c3-c3
+c6-c6-oh-ho   1    0.250         0.000           1.000      same as ho-oh-c3-c3, penalty score=  0.0
+c6-c3-oh-ho   1    0.160         0.000          -3.000      same as ho-oh-c3-c3
+c6-c3-oh-ho   1    0.250         0.000           1.000      same as ho-oh-c3-c3, penalty score=  0.0
+
+IMPROPER
+c3-c6-c2-ce         1.1          180.0         2.0          Using the default value
+c2-c6-c2-c6         1.1          180.0         2.0          Using the default value
+c -c2-ce-c3         1.1          180.0         2.0          Using the default value
+c6-ce-c -o         10.5          180.0         2.0          Using general improper torsional angle  X- X- c- o, penalty score=  6.0)
+c2-ha-c2-ha         1.1          180.0         2.0          Same as X -X -ca-ha, penalty score= 47.1 (use general term))
+c3-o -c -os         1.1          180.0         2.0          Using the default value
+ca-ca-ca-ha         1.1          180.0         2.0          Using general improper torsional angle  X- X-ca-ha, penalty score=  6.0)
+
+NONBON
+  c6          1.9080  0.1094             same as c3 
+
+
+

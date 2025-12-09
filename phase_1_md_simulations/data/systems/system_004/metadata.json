@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_004",
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "DOTAP",
+  "ph_helper": "",
+  "drug": "Paclitaxel",
+  "drug_loading_wt_fraction": 0.09,
+  "notes": "TNBC-targeted: add DOTAP",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

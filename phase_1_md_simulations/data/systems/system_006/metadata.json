@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_006",
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "DOPE",
+  "drug": "Paclitaxel",
+  "drug_loading_wt_fraction": 0.08,
+  "notes": "Endosomal escape helper (DOPE)",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

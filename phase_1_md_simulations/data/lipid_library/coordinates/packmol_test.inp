@@ -1,0 +1,13 @@
+tolerance 2.0
+filetype pdb
+output test_output.pdb
+
+structure DSPC.pdb
+  number 5
+  inside box 0 0 0 20 20 20
+end structure
+
+structure Cholesterol.pdb
+  number 3
+  inside box 0 0 0 20 20 20
+end structure

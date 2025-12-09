@@ -1,0 +1,20 @@
+{
+  "system_id": "SYSTEM_REAL_LNP_001",
+  "n_frames": 50,
+  "total_time_ns": 0.05,
+  "rmsd_nm": {
+    "mean": 2.7959835529327393,
+    "std": 0.6503235697746277,
+    "min": 0.0,
+    "max": 3.418893337249756
+  },
+  "rg_nm": {
+    "mean": 3.013161659580522,
+    "std": 0.003913831970370198,
+    "min": 3.004080902940568,
+    "max": 3.0226192919568344
+  },
+  "log_path": "/home/raviraja/projects/tnbc_ai_lnp/phase_1_md_simulations/results/real_runs/SYSTEM_REAL_LNP_001/log.txt",
+  "trajectory_path": "/home/raviraja/projects/tnbc_ai_lnp/phase_1_md_simulations/results/real_runs/SYSTEM_REAL_LNP_001/trajectory.dcd",
+  "topology_path": "/home/raviraja/projects/tnbc_ai_lnp/phase_1_md_simulations/data/real_systems/SYSTEM_REAL_LNP_001/initial_structure.pdb"
+}

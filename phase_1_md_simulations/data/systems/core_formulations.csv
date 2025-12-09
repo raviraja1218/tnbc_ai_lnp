@@ -1,0 +1,19 @@
+system_id,structural_lipid,ionizable_lipid,peg_lipid,cholesterol,cationic_lipid,ph_helper,drug,drug_loading_wt_fraction,notes,group,membrane_type
+SYSTEM_001,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Paclitaxel,0.08,Baseline LNP: DSPC/MC3/CHOL/PEG + PTX,self_assembly,none
+SYSTEM_002,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Doxorubicin,0.1,Baseline LNP: DSPC/MC3/CHOL/PEG + DOX,self_assembly,none
+SYSTEM_003,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Olaparib,0.07,Baseline LNP: DSPC/MC3/CHOL/PEG + OLA,self_assembly,none
+SYSTEM_004,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,DOTAP,,Paclitaxel,0.09,TNBC-targeted: add DOTAP,self_assembly,none
+SYSTEM_005,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,DC-Chol,,Doxorubicin,0.09,TNBC-targeted: add DC-Chol,self_assembly,none
+SYSTEM_006,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,DOPE,Paclitaxel,0.08,Endosomal escape helper (DOPE),self_assembly,none
+SYSTEM_007,DSPC,SM-102,DSPE-PEG2000,Cholesterol,,DOPE,Olaparib,0.06,SM-102 + DOPE variant,self_assembly,none
+SYSTEM_008,DOPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Paclitaxel,0.08,DOPC-based LNP,self_assembly,none
+SYSTEM_009,POPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Doxorubicin,0.09,POPC-based LNP,self_assembly,none
+SYSTEM_010,POPC,SM-102,DSPE-PEG2000,Cholesterol,,,Olaparib,0.07,POPC + SM-102 variant,self_assembly,none
+SYSTEM_011,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Paclitaxel,0.08,"Membrane interaction with TNBC membrane, based on SYSTEM_001",membrane_interaction,TNBC
+SYSTEM_012,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Paclitaxel,0.08,"Membrane interaction with Normal membrane, based on SYSTEM_001",membrane_interaction,Normal
+SYSTEM_013,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,DOTAP,,Paclitaxel,0.09,"Membrane interaction with TNBC membrane, based on SYSTEM_004",membrane_interaction,TNBC
+SYSTEM_014,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,DOTAP,,Paclitaxel,0.09,"Membrane interaction with Normal membrane, based on SYSTEM_004",membrane_interaction,Normal
+SYSTEM_015,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,DOPE,Paclitaxel,0.08,"Membrane interaction with TNBC membrane, based on SYSTEM_006",membrane_interaction,TNBC
+SYSTEM_016,DSPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,DOPE,Paclitaxel,0.08,"Membrane interaction with Normal membrane, based on SYSTEM_006",membrane_interaction,Normal
+SYSTEM_017,DOPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Paclitaxel,0.08,"Membrane interaction with TNBC membrane, based on SYSTEM_008",membrane_interaction,TNBC
+SYSTEM_018,DOPC,DLin-MC3-DMA,DSPE-PEG2000,Cholesterol,,,Paclitaxel,0.08,"Membrane interaction with Normal membrane, based on SYSTEM_008",membrane_interaction,Normal

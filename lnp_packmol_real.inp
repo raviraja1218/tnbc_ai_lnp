@@ -1,0 +1,18 @@
+tolerance 2.5
+filetype pdb
+output lnp_real_nature.pdb
+
+structure phase_1_md_simulations/data/lipid_library/real_for_paper/DSPC.pdb
+  number 100
+  inside sphere 0. 0. 0. 4.0
+end structure
+
+structure phase_1_md_simulations/data/lipid_library/real_for_paper/Cholesterol.pdb
+  number 40
+  inside sphere 0. 0. 0. 4.0
+end structure
+
+structure phase_1_md_simulations/data/lipid_building_blocks/paclitaxel.pdb
+  number 10
+  inside sphere 0. 0. 0. 3.5
+end structure

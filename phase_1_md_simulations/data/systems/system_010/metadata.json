@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_010",
+  "structural_lipid": "POPC",
+  "ionizable_lipid": "SM-102",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "",
+  "drug": "Olaparib",
+  "drug_loading_wt_fraction": 0.07,
+  "notes": "POPC + SM-102 variant",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

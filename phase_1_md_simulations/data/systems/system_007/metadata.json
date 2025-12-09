@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_007",
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "SM-102",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "DOPE",
+  "drug": "Olaparib",
+  "drug_loading_wt_fraction": 0.06,
+  "notes": "SM-102 + DOPE variant",
+  "group": "self_assembly",
+  "membrane_type": "none"
+}

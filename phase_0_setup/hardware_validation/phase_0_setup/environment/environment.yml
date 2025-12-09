@@ -1,0 +1,38 @@
+name: tnbc_ai_lnp
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.9
+  - cudatoolkit=11.8
+  - openmm
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  - rdkit
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyter
+  - nodejs
+  - pip
+  - pip:
+      - torch-geometric
+      - torch-scatter
+      - torch-sparse
+      - torch-cluster
+      - torch-spline-conv
+      - pytorch-lightning
+      - chemprop
+      - deepchem
+      - mdtraj
+      - mdanalysis
+      - signac
+      - signac-flow
+      - biopython
+      - propy3
+      - autodock-vina

@@ -1,0 +1,9 @@
+Python OK
+NumPy version: 2.2.6
+Pandas version: 2.3.3
+Matplotlib version: 3.10.8
+mdtraj version: 1.10.3
+MDAnalysis version: 2.9.0
+RDKit version: 2025.03.6
+OpenMM version: 8.4
+Environment test OK.

@@ -1,0 +1,14 @@
+{
+  "system_id": "SYSTEM_012",
+  "group": "membrane_interaction",
+  "membrane_type": "Normal",
+  "structural_lipid": "DSPC",
+  "ionizable_lipid": "DLin-MC3-DMA",
+  "peg_lipid": "DSPE-PEG2000",
+  "cholesterol": "Cholesterol",
+  "cationic_lipid": "",
+  "ph_helper": "",
+  "drug": "Paclitaxel",
+  "drug_loading_wt_fraction": 0.08,
+  "notes": "Membrane interaction with Normal membrane, based on SYSTEM_001"
+}

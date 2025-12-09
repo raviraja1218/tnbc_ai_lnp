@@ -1,0 +1,9 @@
+Real TNBC vs normal membrane pair (placeholder waterbox systems)
+
+- TNBC system: SYSTEM_REAL_TNBC_001
+- Normal system: SYSTEM_REAL_NORMAL_001
+
+Mean RMSD (TNBC vs Normal): 3.739 vs 3.717 nm (Δ = 0.0217 nm)
+Mean Rg (TNBC vs Normal):   3.013 vs 3.013 nm (Δ = -0.0001 nm)
+
+(Note: these are TIP3P waterbox placeholder systems; replace with real LNP+membrane coordinates later.)

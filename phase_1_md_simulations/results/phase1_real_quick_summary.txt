@@ -1,0 +1,18 @@
+📄 Real MD QC summary
+   - Source dir: phase_1_md_simulations/results/analysis_qc_real
+
+==============================
+▶ Global overview
+==============================
+🔢 Real systems with summaries: 1
+⏱ Total simulated time (approx): 0.2500 ns
+📉 Mean RMSD across real systems: 3.724 nm
+📐 Mean Rg across real systems:   3.013 nm
+
+==============================
+▶ Per-system snapshot
+==============================
+• SYSTEM_REAL_001
+   - frames: 250, time: 0.2500 ns
+   - RMSD (nm): mean=3.724, std=0.579
+   - Rg   (nm): mean=3.013, std=0.004

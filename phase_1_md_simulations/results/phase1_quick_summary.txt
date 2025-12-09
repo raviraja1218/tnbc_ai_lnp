@@ -1,0 +1,59 @@
+📄 Loading Phase 1 core dataset...
+   - /home/raviraja/projects/tnbc_ai_lnp/phase_1_md_simulations/results/phase1_core_dataset.csv
+
+==============================
+▶ Global overview
+==============================
+🔢 Total systems: 18
+
+📦 Systems by group:
+   - self_assembly: 10
+   - membrane_interaction: 8
+
+🧫 Membrane types (including 'none'):
+   - none: 10
+   - TNBC: 4
+   - Normal: 4
+
+💊 Drug usage across systems:
+   - Paclitaxel: 12
+   - Doxorubicin: 3
+   - Olaparib: 3
+
+==============================
+▶ Self-assembly vs. membrane interaction
+==============================
+🧪 Self-assembly systems: 10
+🧲 Membrane-interaction systems: 8
+
+==============================
+▶ Simulation & QC metrics
+==============================
+⏱ Total simulated time (approx): 8.996 ns
+⏱ Mean simulated time per system: 0.4998 ns
+📉 Mean RMSD across all systems: 58.30 Å
+📐 Mean Rg across all systems: 7.80 nm
+
+🔎 Self-assembly systems QC:
+   - Mean RMSD: 58.18 Å
+   - Mean Rg:   7.77 nm
+
+🔎 Membrane-interaction systems QC:
+   - Mean RMSD: 58.46 Å
+   - Mean Rg:   7.85 nm
+
+==============================
+▶ Composition snapshot
+==============================
+   - structural lipids:
+       • DSPC: 13
+       • DOPC: 3
+       • POPC: 2
+   - ionizable lipids:
+       • DLin-MC3-DMA: 16
+       • SM-102: 2
+   - cationic lipids:
+       • DOTAP: 3
+       • DC-Chol: 1
+   - pH / helper lipids:
+       • DOPE: 4
